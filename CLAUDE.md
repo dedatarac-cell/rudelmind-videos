@@ -15,10 +15,7 @@ zu diesem Dokument entscheiden, die passenden Skills selbst wählen.
 4. **Prüfen:** Checkliste unten abarbeiten, Einzelbilder wirklich ansehen, Fehler beheben.
 5. **Liefern:** fertiges MP4 schicken, dazu Beschreibungstext mit Hashtags.
 
-**Posten:** Der Nutzer hat am 29.12.2026 automatisches Posten auf TIEFSEELE erlaubt, ohne Rückfrage, zwischen 13 und
-22 Uhr deutscher Zeit. Es gibt dafür schon geplante Aufgaben (13 und 19 Uhr): erst nachsehen, nie doppelt posten.
-Vorher Checkliste abarbeiten und mit erfolgreichen Videos der Nische vergleichen. „stopp“ heißt: nicht posten.
-Keine fremden Videos
+**Nie ohne ausdrückliches Okay des Nutzers für genau dieses Video posten.** Keine fremden Videos
 übernehmen oder nachbauen; Ideen und Muster sind in Ordnung.
 
 ## Zwei Kanäle, zwei Looks
