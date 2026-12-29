@@ -1,0 +1,6 @@
+.hyperframes/
+node_modules/
+renders/
+ton/roh.wav
+ton/vor.wav
+*.mp4
