@@ -28,7 +28,7 @@ Sagt der Nutzer nichts dazu, ist **TIEFSEELE** gemeint (aktueller Hauptkanal).
 | Erzählung | Alltag als Metapher (Schirm, Notausgang, Sack) | wahres Tierverhalten, dann „und bei dir?“ |
 | Hintergrund | fast schwarz bis dunkelblau (um `#0f1015`), ein Lichtkegel oder Glühen | farbige Illustration (Abendrot, Nacht, Tiefsee) |
 | Akzentfarbe | Orange `#ff993c` | Gelb `#fdd746`, Unterwasser Türkis |
-| Vorlagen | `schirm.mp4`, `notausgang.mp4`, `Der_Sack.mp4` | `kuckuck.mp4`, `anglerfisch.mp4`, `hund.mp4` |
+| Vorlagen | `schirm.mp4`, `notausgang.mp4`, `Der_Sack.mp4`, `Das_Feuer.mp4` | `kuckuck.mp4`, `anglerfisch.mp4`, `hund.mp4` |
 
 Farbcode bei TIEFSEELE, immer gleich: **Weiß** = Hauptfigur (du), **Grau** = Menschen, die nehmen
 oder gehen, **Orange** = Menschen, die bleiben, Licht, Hoffnung. Die Mimik läuft fast nur über die Augenbrauen.
@@ -64,11 +64,14 @@ Kleine Datenbasis, daher Hinweise und keine Gesetze. Nach neuen Videos aktualisi
 
 - **Die ersten 3 Sekunden entscheiden.** Die Tiergeschichten hielten dort am besten (gut die Hälfte blieb),
   Strichmännchen eher ein Drittel bis zwei Fünftel. Deshalb früher Bewegung, Gefahr oder ein Rätsel zeigen.
-- **Konkrete Handlung schlägt allgemeine Aussage.** Das Video vom verbrannten Haus wurde von den kurzen Videos
+- **Konkrete Handlung schlägt allgemeine Aussage.** `Das_Feuer.mp4` (verbranntes Haus) wurde von den kurzen Videos
   am häufigsten zu Ende geschaut: klare Szene, Verlust, dann einer, der zurückkommt.
-- **Deutsch mit Sprecher schlägt Englisch nur mit Text.** `seil.mp4` (Englisch, ohne Sprecher) hielt deutlich schlechter.
-- **Nicht nach Aufrufen urteilen.** `notausgang.mp4` hat die meisten Aufrufe, wurde aber am kürzesten angesehen.
-  Maßstab sind die Haltequote bei 3 s, die durchschnittliche Sehdauer und der Anteil, der bis zum Ende schaut.
+- **Deutsch mit Sprecher ist Standard.** `seil.mp4` (Englisch, ohne Sprecher) hielt schlechter, erreichte aber auch
+  ein anderes Publikum. Ein einzelnes Video beweist nichts.
+- **Nicht nach Aufrufen urteilen.** Viele Aufrufe können von Zuschauern kommen, die kein Deutsch verstehen.
+  Maßstab sind die Haltequote bei 3 s, die durchschnittliche Sehdauer und der Anteil, der bis zum Ende schaut,
+  immer zusammen mit den Ländern der Zuschauer.
+- Dieses Repository ist öffentlich: genaue Kontozahlen gehören nicht in diese Datei.
 
 ## Checkliste vor dem Liefern
 
@@ -85,6 +88,6 @@ zum Beispiel `#freundschaft #falschefreunde #psychologie #selbstwert #mindset`.
 
 ## Ablage
 
-Fertige Videos liegen als `kurzer-name.mp4` im Hauptordner. Von den ersten sieben gibt es keinen Quellcode.
+Fertige Videos liegen als `kurzer-name.mp4` im Hauptordner. Von den ersten acht liegt kein Quellcode im Repository.
 Bei neuen Videos den Code (ohne `node_modules` und Zwischendateien) unter `projekte/kurzer-name/` mitspeichern,
 damit Figuren und Szenen wiederverwendbar sind.
