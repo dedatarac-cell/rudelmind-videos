@@ -71,4 +71,4 @@ import re, json
 AF = "acompressor=threshold=-20dB:ratio=2.5:attack=8:release=160:makeup=4"
 r = subprocess.run(["ffmpeg", "-hide_banner", "-i", "/tmp/roh.wav", "-af", AF + ",ebur128", "-f", "null", "-"], capture_output=True, text=True).stderr
 g = -14 - float(re.findall(r"I:\s+(-?[\d.]+) LUFS", r)[-1]) + .4
-subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", "/tmp/roh.wav", "-af", f"{AF},volume={g}dB,aresample=192000,alimiter=limit=-3dB:level=0:attack=2:release=60,aresample=48000", "-c:a", "pcm_s16le", "assets/ton.wav"], check=True)
+subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", "/tmp/roh.wav", "-af", f"{AF},volume={g}dB,aresample=192000,alimiter=limit=-4.2dB:level=0:attack=2:release=60,aresample=48000", "-c:a", "pcm_s16le", "assets/ton.wav"], check=True)
