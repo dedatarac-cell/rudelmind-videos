@@ -43,6 +43,7 @@ Dauerauftrag des Nutzers. Bei Themen wie Koran, Propheten, Dua, Gebet oder Ramad
 - Propheten, Engel und Gefährten werden nie gezeigt. Keine Musik, nur Naturgeräusche.
 - Der Nutzer erlaubt dafür dauerhaft, passende Skills und die Crew (`quellen-pruefer`, `video-pruefer`) einzusetzen.
 - Länge frei, meist 30–60 s.
+- Sprecher ist immer die feste Erzählstimme aus `projekte/werkzeug/sprecher.py`. Auch für andere Videos mit Sprecher nutzbar.
 
 ## Aufbau der Geschichte
 

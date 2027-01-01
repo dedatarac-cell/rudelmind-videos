@@ -6,10 +6,10 @@ import json, sys, wave, re, numpy as np
 from faster_whisper import WhisperModel
 d, pj, out, js = sys.argv[1:5]; P = json.load(open(pj)); D = json.load(open(f"{d}/dauer.json"))
 m = WhisperModel("small", compute_type="int8", cpu_threads=4)
-t = P["start"]; stuecke = []; zeilen = []; SR = 22050
+t = P["start"]; stuecke = []; zeilen = []
 anzeige = P.get("anzeige", {})
 for i, z in enumerate(D):
-    w = wave.open(f"{d}/{i:02d}.wav"); a = np.frombuffer(w.readframes(w.getnframes()), np.int16)
+    w = wave.open(f"{d}/{i:02d}.wav"); SR = w.getframerate(); a = np.frombuffer(w.readframes(w.getnframes()), np.int16)
     text = anzeige.get(str(i), re.sub(r"[{}]", "", z["text"])); soll = text.split()
     seg, _ = m.transcribe(f"{d}/{i:02d}.wav", language="de", word_timestamps=True, beam_size=5, initial_prompt="Yunus, Prophet Allahs, Friede sei mit ihm.")
     ist = [x for s in seg for x in s.words]; gehoert = "".join(x.word for x in ist).strip()
