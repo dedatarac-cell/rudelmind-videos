@@ -1,0 +1,5 @@
+.hyperframes/
+node_modules/
+renders/
+# wird mit ton.py neu erzeugt
+assets/ton.wav

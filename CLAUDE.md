@@ -34,6 +34,16 @@ Farbcode bei TIEFSEELE, immer gleich: **Weiß** = Hauptfigur (du), **Grau** = Me
 oder gehen, **Orange** = Menschen, die bleiben, Licht, Hoffnung. Die Mimik läuft fast nur über die Augenbrauen.
 Wichtige Dinge dürfen kurze Schilder haben („NOTAUSGANG“, „OHNE UNS BIST DU NICHTS!“).
 
+## Islam-Videos (Look „Nacht & Gold“)
+
+Dauerauftrag des Nutzers. Bei Themen wie Koran, Propheten, Dua, Gebet oder Ramadan den Projekt-Skill `islam-video` nutzen
+(`.claude/skills/islam-video/SKILL.md`). Vorlage: `yunus.mp4`.
+
+- **Nichts Ausgedachtes:** jeder Satz der Geschichte ist vor dem Bauen mit Koranvers oder authentischem Hadith belegt.
+- Propheten, Engel und Gefährten werden nie gezeigt. Keine Musik, nur Naturgeräusche.
+- Der Nutzer erlaubt dafür dauerhaft, passende Skills und die Crew (`quellen-pruefer`, `video-pruefer`) einzusetzen.
+- Länge frei, meist 30–60 s.
+
 ## Aufbau der Geschichte
 
 1. **Einstieg (0–3 s):** der stärkste Satz zuerst, mitten in der Handlung. Kein Vorlauf, keine Begrüßung.
