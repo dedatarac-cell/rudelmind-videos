@@ -10,7 +10,7 @@ Vorlage für alles: `projekte/yunus/` (Video `yunus.mp4`). Technik, Titelbild un
 
 ## Was erlaubt ist
 - **Quelle zuerst:** Koranverse mit `python3 projekte/werkzeug/koran.py 21:87-88` nachschlagen, erst danach schreiben.
-  Nie aus dem Gedächtnis zitieren. Jeder Satz der Geschichte bekommt in `text/zeilen.txt` seinen Vers als Kommentar.
+  Nie aus dem Gedächtnis zitieren. Jeder Satz der Geschichte bekommt in `text/erzaehlung.txt` seinen Vers als Kommentar.
 - **Hadith** nur, wenn Sammlung, Nummer und Einstufung (sahih oder hasan) an einer echten Quelle nachgelesen wurden.
   Geht das nicht, Hadith weglassen. Israʾiliyyat, Legenden und „man erzählt sich“ nie als Tatsache.
 - Nichts ausschmücken: keine erfundenen Dialoge, Gefühle, Namen, Zahlen oder Wetter.
@@ -28,12 +28,16 @@ Vorlage für alles: `projekte/yunus/` (Video `yunus.mp4`). Technik, Titelbild un
 - Keine fremden Videos nachbauen.
 
 ## Ablauf
-1. Thema und Verse wählen, Skript nach `CLAUDE.md` (Einstieg, Zuspitzung, Wendung, Hoffnung, Frage). 30–60 s sind hier in Ordnung.
+1. Thema und Verse wählen, Skript nach `CLAUDE.md` (Einstieg, Zuspitzung, Wendung, Hoffnung, Frage). 30–90 s sind hier in Ordnung.
 2. Agent `quellen-pruefer` prüft jede Zeile. Ohne sein „belegt“ geht es nicht weiter.
-3. Stimme: **immer dieselbe feste Erzählstimme** (`werkzeug/stimme/erzaehler.json`), vom Nutzer gewünscht. Nicht wechseln, nichts klonen.
-   `sprecher.py zeilen.txt ordner` (Tempo 0.88 ist eingestellt), dann `wortzeiten.py ordner pausen.json stimme.wav zeiten.js`.
-   Beide mit einem Python, das onnxruntime, numpy und faster-whisper hat. Werte unter 1.00 in der Ausgabe nachhören lassen oder
-   den Satz umformulieren. Namen für die Aussprache in `LAUT` eintragen; der Untertitel bleibt richtig geschrieben.
+3. Stimme: **immer dieselbe feste Erzählstimme** („Stimme 2“, vom Nutzer ausgesucht, gespeichert in `werkzeug/stimme/erzaehler.npz`).
+   Nicht wechseln, nie echte Personen nachmachen. Frühere Stimmen hat der Nutzer als „roboterhaft“ abgelehnt, darum:
+   - **Erzählen statt aufzählen:** zusammenhängender Text, direkte Ansprache („Stell dir vor …“), Spannung, Fragen, Wendung.
+   - **Am Stück sprechen**, nie Satz für Satz: `erzaehler.py text.txt aufnahme.wav --saat 1` (mehrere Saaten, beste nehmen).
+   - `zeiten_am_stueck.py text.txt aufnahme.wav zeiten-roh.js` prüft jedes Wort und misst die Zeiten.
+   - `angleichen.py aufnahme.wav zeiten-roh.js fertig.wav zeiten.js --pause 12:1.2` hält die Tonhöhe gleich und setzt Spannungspausen.
+   Läuft mit einem Python, das onnxruntime, numpy, tokenizers und faster-whisper hat. Rechenzeit etwa 4 s je Sekunde Ton.
+   Aussprache von Namen steht in `LAUT` in `erzaehler.py`; der Untertitel bleibt richtig geschrieben.
 4. Szenen in `scene.js`, an Zeilenzeiten `A(n)` festgemacht. Fisch, Meer, Schiff, Strand, Menge, betende Person aus `yunus` wiederverwenden.
    Look: tiefes Nachtblau, Gold `#f5c451`, Quelle als kleines Schild bei y ≈ 275.
 5. Ton: `ton.py` mit `werkzeug/mischen.py` (Naturgeräusche unter der Stimme, −14 LUFS).

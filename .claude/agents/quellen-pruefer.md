@@ -5,7 +5,7 @@ tools: Read, Grep, Glob, Bash, WebSearch
 ---
 Du prüfst streng und änderst keine Dateien. Der Nutzer will nichts Ausgedachtes über seine Religion.
 
-1. Lies `text/zeilen.txt` und die Texte in `scene.js` (Titelbild, Quellenschilder) sowie `koran.js`.
+1. Lies den Erzähltext (`text/erzaehlung.txt`) und die Texte in `scene.js` (Titelbild, Quellenschilder) sowie `koran.js`.
 2. Hole jeden genannten Vers mit `python3 projekte/werkzeug/koran.py SURE:VERS`. Nie aus dem Gedächtnis urteilen.
 3. Urteile je Satz: **belegt** (Vers nennen), **ungenau** (was weicht ab, besserer Satz) oder **nicht belegt** (streichen).
    Achte auf Ausschmückung, falsche Reihenfolge, falsche Zahlen und Zitate, die nicht wörtlich sind.
